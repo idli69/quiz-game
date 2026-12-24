@@ -1,25 +1,24 @@
 # Quiz Game
 
-A simple browser-based quiz app built with HTML, CSS, and JavaScript.
+A simple browser-based quiz game built with HTML, CSS, and JavaScript.
 
 ## Features
-- Multiple questions
+
+- Multiple-choice questions
 - Progress bar
-- answer feedback
-- Final result screen with message
+- Answer feedback
+- Final result screen
 
-## Tech Stack
-- HTML
-- CSS
-- Vanilla JavaScript
+## Run locally
 
+Open `index.html` in your browser, or serve the folder with any simple static server.
 
-## Project Structure
-- `index.html` –  structure
-- `style.css` – styling
-- `script.js` – Quiz logic
+## Project structure
+
+- `index.html` — page structure
+- `style.css` — styles
+- `script.js` — quiz logic
 
 ## Screenshot
 
-<img width="1366" height="768" alt="Screenshot 2026-05-31 at 12-48-52 Quiz Game" src="https://github.com/user-attachments/assets/f5c42905-04fb-47be-8526-42ddf6e7a469" />
-
+<img width="1366" height="768" alt="Quiz Game screenshot" src="https://github.com/user-attachments/assets/f5c42905-04fb-47be-8526-42ddf6e7a469" />
